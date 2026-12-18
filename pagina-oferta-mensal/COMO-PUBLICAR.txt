@@ -1,0 +1,43 @@
+COMO COLOCAR A PÁGINA NO AR PELO GITHUB PAGES (TESTE)
+Tudo pelo site do GitHub, no computador. Leva uns 10 minutos.
+
+1. Criar a conta
+   - Entre em https://github.com e toque em "Sign up".
+   - Use seu e-mail, crie uma senha e escolha um nome de usuário.
+     O nome de usuário vira parte do endereço da página
+     (ex.: usuário "causadabiblia" -> causadabiblia.github.io).
+   - Confirme o código que o GitHub manda para o seu e-mail.
+
+2. Criar o repositório (a "pasta" da página)
+   - No canto de cima, clique em "+" e depois em "New repository".
+   - Em "Repository name", escreva: oferta-mensal
+   - Deixe marcado "Public" (o plano gratuito só publica páginas públicas).
+   - Clique em "Create repository".
+
+3. Subir os arquivos
+   - Descompacte o arquivo pagina-oferta-mensal.zip no computador.
+   - Na página do repositório, clique em "uploading an existing file".
+   - Selecione os 29 arquivos (index.html e os 28 oferta-dia-XX.ics)
+     e arraste todos de uma vez para a janela. Não precisa subir este
+     COMO-PUBLICAR.txt.
+   - Espere carregar e clique no botão verde "Commit changes".
+
+4. Ligar a página
+   - No repositório, clique em "Settings" e, no menu da esquerda, em "Pages".
+   - Em "Source", escolha "Deploy from a branch".
+   - Em "Branch", escolha "main" e a pasta "/ (root)". Clique em "Save".
+   - Espere 1 a 2 minutos e recarregue: aparece o endereço da página,
+     no formato https://SEU-USUARIO.github.io/oferta-mensal/
+
+5. Mandar para alguém com o dia já escolhido
+   - Coloque #dia- e o número no fim do endereço. Exemplo para o dia 10:
+     https://SEU-USUARIO.github.io/oferta-mensal/#dia-10
+   - Sem o #dia, a pessoa escolhe o dia na própria página.
+
+Observações
+- A página mostra a faixa "Versão de teste". Na versão oficial, no site
+  da SBB, ela sai.
+- Antes de divulgar de verdade, confirme a chave Pix com o financeiro.
+- No iPhone, abra o link pelo Safari. Dentro do navegador do WhatsApp
+  ou de outros apps, o lembrete pode não abrir a agenda; nesse caso,
+  toque nos três pontinhos e escolha "Abrir no Safari".
