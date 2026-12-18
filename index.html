@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oferta mensal Causa da Bíblia</title>
+<meta name="claude:search" content="Página simples para a oferta mensal da Causa da Bíblia, em três passos: escolher o dia do mês, copiar a chave Pix ou ver os dados para depósito e colocar um lembrete mensal na agenda do celular. Visual azul, letras grandes, botões grandes e contagem de dias, pensado para idosos.">
+<meta name="theme-color" content="#00557A">
+<meta property="og:title" content="Sua oferta mensal · Causa da Bíblia">
+<meta property="og:description" content="Escolha o dia, faça o Pix e coloque o lembrete no celular. Leva menos de um minuto.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sbb:#008FC7;--deep:#00557A;--navy:#003B55;--tint:#E6F4FA;--soft:#CCE9F5;--org:#FF6738;--orgd:#C2410C;--ink:#0D1F29;--mute:#3D5563;--line:#BFDCE9;--ok:#0F7A4A}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--tint);scroll-padding-top:12px}
+body{margin:0;background:var(--tint);color:var(--ink);font:500 19px/1.5 Figtree,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:560px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+header{background:linear-gradient(165deg,var(--sbb) 0%,var(--deep) 70%,var(--navy) 100%);color:#fff;padding:22px 0 64px;position:relative;overflow:hidden}
+header .org{margin:0;font-weight:700;font-size:16px;opacity:.95}
+header h1{font-size:clamp(34px,9vw,46px);line-height:1.05;margin:10px 0 8px;font-weight:800}
+header p.lead{margin:0;font-size:19px;max-width:22em}
+header svg{position:absolute;right:-18px;bottom:-14px;width:170px;height:auto;opacity:.2}
+main{margin-top:-44px;position:relative}
+.card{background:#fff;border-radius:22px;padding:20px 18px 22px;margin-bottom:14px;box-shadow:0 6px 20px rgba(0,59,85,.12)}
+.st{display:flex;gap:12px;align-items:center;margin:0 0 14px}
+.st i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--deep);color:#fff;font:800 21px/40px Figtree,sans-serif;text-align:center;font-style:normal}
+.st.done i{background:var(--ok)}
+.st h2{margin:0;font-size:23px;line-height:1.2;color:var(--navy)}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.quick button,.days button{min-height:62px;border:2px solid var(--line);border-radius:16px;background:var(--tint);color:var(--navy);font:800 25px Figtree,sans-serif;cursor:pointer}
+.quick .other{font-size:18px}
+.quick button[aria-pressed=true],.days button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px;padding-top:12px;border-top:2px dashed var(--line)}
+.days button{min-height:54px;font-size:21px}
+.chosen{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--tint);border-radius:16px;padding:14px 16px;margin-top:14px}
+.chosen b{font-size:22px;color:var(--navy)}
+.pill{background:var(--deep);color:#fff;border-radius:999px;padding:6px 16px;font-weight:800;font-size:19px;white-space:nowrap}
+.pill.near{background:var(--orgd)}
+.key{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border:2px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:12px}
+.key span{font-size:16px;color:var(--mute);font-weight:700}
+.key strong{font-size:22px;color:var(--navy);word-break:break-all}
+.b{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:66px;border:0;border-radius:18px;font:800 22px/1.2 Figtree,"Segoe UI",Roboto,Arial,sans-serif;padding:12px 18px;cursor:pointer;text-decoration:none;text-align:center;background:var(--deep);color:#fff}
+.b.s2{min-height:56px;font-size:19px;margin-top:12px;background:#fff;color:var(--deep);border:2px solid var(--deep)}
+.b.copied{background:var(--ok)}
+.b.off{background:#E3EBEF;color:var(--mute);cursor:default}
+.b svg{width:26px;height:26px;flex:none}
+.b:focus-visible,.quick button:focus-visible,.days button:focus-visible,summary:focus-visible,a:focus-visible{outline:4px solid var(--org);outline-offset:3px}
+.how{margin:12px 0 0;padding:0;list-style:none;font-size:18px;color:var(--mute)}
+.how li{padding-left:28px;position:relative;margin:4px 0}
+.how li::before{content:"";position:absolute;left:6px;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--sbb)}
+.ok{margin:12px 0 0;font-weight:700;color:var(--ok);font-size:18px}
+.ok:empty{display:none}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-weight:700;color:var(--deep);font-size:18px;min-height:44px;display:flex;align-items:center}
+.qr{display:flex;gap:14px;align-items:center;margin-top:8px}
+.qr svg{width:136px;height:136px;flex:none;border:1px solid var(--line);border-radius:10px}
+.qr p{margin:0;font-size:17px;color:var(--mute)}
+.bank{display:flex;flex-direction:column;background:var(--tint);border-radius:14px;padding:12px 14px;margin-top:10px}
+.bank b{color:var(--navy);font-size:19px}
+.bank span{font-size:19px;font-weight:600}
+.bnote{font-size:16px;color:var(--mute);margin:10px 0 0}
+.alert{display:flex;gap:10px;align-items:flex-start;background:#FFF1EB;border-radius:14px;padding:12px 14px;margin-top:14px;font-size:17px}
+.alert b{color:var(--navy)}
+.steps{margin:10px 0 0;padding-left:26px;font-size:18px}.steps li{margin:6px 0}
+.alt{margin:12px 0 0;font-size:17px;text-align:center}
+.alt a{color:var(--deep);font-weight:800}
+footer{text-align:center;padding:10px 0 34px;color:var(--mute);font-size:16px}
+footer q{display:block;font-size:19px;color:var(--navy);font-weight:600;margin:6px 0 4px;quotes:"“" "”"}
+footer p{margin:2px 0}
+.test{background:#FFF1EB;color:#7A2E0E;text-align:center;font-weight:700;font-size:15px;padding:6px 12px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="test">Versão de teste</div>
+<header>
+ <div class="wrap">
+  <p class="org">Sociedade Bíblica do Brasil · Causa da Bíblia</p>
+  <h1 id="h1">Sua oferta mensal</h1>
+  <p class="lead">Três passos simples. Leva menos de um minuto.</p>
+ </div>
+ <svg viewBox="0 0 200 140" aria-hidden="true"><path d="M100 30c-24-14-58-18-90-12v104c32-6 66-2 90 12z" fill="#fff"/><path d="M100 30c24-14 58-18 90-12v104c-32-6-66-2-90 12z" fill="#fff" opacity=".8"/><path d="M100 30v104" stroke="#00557A" stroke-width="4"/></svg>
+</header>
+
+<main class="wrap">
+ <section class="card" id="p1">
+  <div class="st" id="st1"><i>1</i><h2 id="q1">Qual dia do mês fica melhor?</h2></div>
+  <div class="quick" id="quick" role="group" aria-label="Dia do mês"></div>
+  <div class="days" id="days" hidden role="group" aria-label="Outros dias"></div>
+  <div class="chosen" id="chosen" hidden><b id="dayTxt">Todo dia 20</b><span class="pill" id="left">Faltam 2 dias</span></div>
+ </section>
+
+ <section class="card" id="p2">
+  <div class="st" id="st2"><i>2</i><h2>Faça o Pix</h2></div>
+  <div class="key"><span>Chave Pix</span><strong>doesbb@sbb.org.br</strong></div>
+  <button class="b" id="copy" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span id="copyTxt">Copiar a chave Pix</span></button>
+  <p class="ok" id="ok" role="status" aria-live="polite"></p>
+  <ul class="how"><li>Abra o app do seu banco e escolha <b>Pix</b>.</li><li>Cole a chave e digite o valor da sua oferta.</li></ul>
+  <div class="alert"><span>Antes de confirmar, veja se aparece <b>Sociedade Bíblica do Brasil</b>.</span></div>
+  <details><summary>Vai pagar com outro celular? Ver o QR code</summary><div class="qr"><svg role="img" aria-label="QR code do Pix" viewBox="0 0 53 53" class="segno"><path fill="#fff" d="M0 0h53v53h-53z"/><path class="qrline" stroke="#0b2230" d="M2 2.5h7m2 0h4m2 0h2m1 0h2m1 0h3m2 0h3m1 0h3m1 0h3m3 0h1m1 0h7m-49 1h1m5 0h1m1 0h1m2 0h1m1 0h1m1 0h2m4 0h2m4 0h1m3 0h1m3 0h1m2 0h3m1 0h1m5 0h1m-49 1h1m1 0h3m1 0h1m4 0h1m1 0h2m2 0h4m1 0h3m3 0h1m1 0h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m8 0h3m3 0h3m1 0h1m3 0h3m1 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h4m1 0h1m1 0h9m1 0h1m1 0h1m2 0h1m4 0h1m1 0h3m1 0h1m-49 1h1m5 0h1m3 0h1m3 0h4m3 0h2m3 0h1m2 0h3m1 0h3m2 0h1m3 0h1m5 0h1m-49 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-40 1h2m2 0h7m2 0h1m3 0h1m1 0h2m2 0h2m2 0h2m1 0h2m-41 1h1m1 0h1m1 0h1m1 0h1m4 0h2m1 0h2m1 0h1m1 0h1m1 0h6m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m3 0h1m2 0h1m-48 1h1m9 0h3m1 0h2m1 0h3m1 0h1m3 0h1m3 0h1m2 0h2m1 0h1m5 0h1m1 0h1m1 0h1m2 0h1m-49 1h1m1 0h1m1 0h5m2 0h1m3 0h1m2 0h1m1 0h1m3 0h2m1 0h3m2 0h2m1 0h3m3 0h1m2 0h2m1 0h2m-46 1h2m2 0h2m1 0h5m2 0h3m1 0h1m2 0h3m1 0h2m1 0h3m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-48 1h2m2 0h1m1 0h2m1 0h1m2 0h2m1 0h1m1 0h1m2 0h2m2 0h1m1 0h3m1 0h7m1 0h1m2 0h4m3 0h1m-49 1h1m2 0h2m4 0h5m2 0h1m1 0h1m1 0h1m1 0h4m3 0h1m1 0h2m2 0h2m2 0h1m1 0h1m1 0h4m1 0h1m-48 1h1m3 0h3m1 0h5m1 0h1m1 0h2m4 0h3m3 0h1m1 0h1m1 0h2m1 0h1m1 0h4m2 0h1m3 0h1m-49 1h1m1 0h2m5 0h1m3 0h1m1 0h2m3 0h1m1 0h1m4 0h1m2 0h2m2 0h2m1 0h1m1 0h1m2 0h4m1 0h1m-48 1h1m1 0h1m2 0h5m6 0h4m2 0h6m3 0h1m3 0h1m5 0h1m1 0h2m3 0h1m-49 1h3m2 0h1m1 0h2m2 0h4m1 0h4m3 0h2m2 0h2m1 0h3m1 0h4m5 0h3m1 0h2m-49 1h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h4m2 0h2m2 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m-49 1h1m1 0h4m1 0h2m1 0h2m3 0h2m7 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h2m-48 1h3m2 0h1m2 0h1m1 0h1m2 0h4m1 0h2m3 0h1m2 0h3m2 0h1m2 0h2m1 0h2m2 0h1m1 0h2m-44 1h1m1 0h1m2 0h2m1 0h3m3 0h1m1 0h1m7 0h3m2 0h2m2 0h3m1 0h1m3 0h1m1 0h1m1 0h1m-45 1h6m1 0h2m3 0h6m1 0h5m1 0h1m2 0h2m3 0h2m1 0h7m1 0h2m-49 1h5m3 0h4m2 0h1m2 0h3m2 0h1m3 0h1m1 0h2m2 0h2m2 0h2m2 0h1m3 0h1m3 0h1m-49 1h1m1 0h1m1 0h1m1 0h1m1 0h6m1 0h2m5 0h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h1m-44 1h1m3 0h2m2 0h4m1 0h1m3 0h2m3 0h4m3 0h1m1 0h1m1 0h1m1 0h2m3 0h2m1 0h1m-47 1h1m1 0h10m2 0h2m1 0h2m1 0h9m1 0h3m2 0h2m1 0h6m1 0h3m-48 1h1m1 0h3m5 0h2m1 0h2m2 0h2m1 0h3m1 0h1m1 0h2m2 0h3m1 0h2m4 0h1m1 0h1m3 0h2m-49 1h1m5 0h2m1 0h1m2 0h1m2 0h1m2 0h3m1 0h1m1 0h1m1 0h4m2 0h2m1 0h2m1 0h1m2 0h3m2 0h1m1 0h1m-49 1h4m1 0h1m1 0h1m2 0h4m2 0h2m1 0h1m1 0h1m2 0h2m1 0h1m3 0h2m2 0h1m4 0h2m1 0h1m1 0h2m1 0h1m-49 1h5m1 0h1m1 0h1m3 0h2m1 0h1m3 0h4m3 0h1m1 0h1m1 0h3m1 0h3m1 0h1m1 0h4m4 0h1m-47 1h4m1 0h1m1 0h2m6 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h1m3 0h1m1 0h3m1 0h1m1 0h1m-46 1h2m1 0h4m1 0h1m1 0h2m1 0h7m2 0h2m2 0h1m1 0h3m1 0h3m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m-46 1h1m4 0h1m1 0h2m5 0h2m1 0h1m1 0h3m1 0h1m3 0h1m3 0h1m3 0h1m3 0h2m2 0h1m1 0h2m-47 1h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m5 0h1m1 0h3m1 0h1m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m-48 1h1m1 0h2m4 0h1m2 0h1m1 0h4m1 0h1m2 0h3m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m4 0h4m2 0h1m-49 1h2m1 0h2m1 0h1m3 0h4m2 0h1m2 0h1m1 0h1m2 0h1m1 0h3m3 0h2m1 0h2m1 0h1m3 0h1m2 0h1m2 0h1m-48 1h2m1 0h2m3 0h1m1 0h2m1 0h1m3 0h2m1 0h2m2 0h2m2 0h1m1 0h1m3 0h1m1 0h1m2 0h4m1 0h1m1 0h1m-47 1h1m3 0h2m1 0h4m1 0h1m2 0h2m3 0h1m3 0h2m1 0h1m2 0h1m4 0h2m3 0h2m4 0h2m-48 1h3m5 0h1m1 0h1m2 0h1m3 0h2m3 0h1m1 0h1m2 0h3m1 0h2m2 0h1m4 0h3m4 0h1m-49 1h3m3 0h2m1 0h2m1 0h1m1 0h3m1 0h2m2 0h5m1 0h3m1 0h1m1 0h1m1 0h3m1 0h5m3 0h1m-41 1h1m1 0h1m1 0h1m2 0h1m5 0h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m3 0h2m1 0h2m-49 1h7m2 0h2m1 0h1m1 0h1m2 0h6m1 0h1m1 0h1m2 0h1m2 0h2m2 0h2m1 0h2m1 0h1m1 0h1m2 0h2m-49 1h1m5 0h1m3 0h1m2 0h2m6 0h2m3 0h1m1 0h2m2 0h3m1 0h1m1 0h1m1 0h1m3 0h1m2 0h2m-49 1h1m1 0h3m1 0h1m1 0h5m2 0h2m1 0h1m1 0h1m1 0h7m2 0h4m1 0h2m2 0h5m1 0h1m1 0h1m-49 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h3m2 0h1m1 0h1m1 0h2m1 0h2m3 0h1m4 0h1m2 0h3m1 0h1m3 0h1m-49 1h1m1 0h3m1 0h1m1 0h1m1 0h6m1 0h2m2 0h2m1 0h4m2 0h2m2 0h1m1 0h1m3 0h3m1 0h1m2 0h2m-49 1h1m5 0h1m3 0h1m4 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h2m2 0h2m2 0h1m4 0h3m1 0h1m-48 1h7m1 0h3m1 0h5m1 0h2m2 0h1m1 0h4m3 0h1m3 0h1m3 0h2m1 0h1m1 0h2m1 0h2"/></svg><p>Abra o Pix no app do banco e aponte a câmera para este código.</p></div><button class="b s2" id="copyCode" type="button">Copiar código Pix copia e cola</button><p class="ok" id="ok2" role="status" aria-live="polite"></p></details>
+  <details><summary>Prefere depósito em conta?</summary>
+   <div class="bank"><b>Banco do Brasil</b><span>Agência 3348 · Conta corrente 6197-2</span></div>
+   <div class="bank"><b>Bradesco</b><span>Agência 3390 · Conta corrente 18512-4</span></div>
+   <p class="bnote">Em nome da Sociedade Bíblica do Brasil, CNPJ 33.579.376/0001-51. Para receber o recibo da doação, faça um depósito identificado.</p>
+  </details>
+  <details><summary>Prefere boleto ou cartão de crédito?</summary>
+   <p class="bnote" style="color:var(--ink);font-size:18px">Boleto e cartão de crédito (em até 12 vezes) ficam no site oficial da SBB. Lá você escolhe o valor e a forma de pagar.</p>
+   <a class="b s2" href="https://ofertas.sbb.org.br/">Abrir o site oficial da SBB</a>
+  </details>
+ </section>
+
+ <section class="card" id="p3">
+  <div class="st" id="st3"><i>3</i><h2>Não esqueça nos próximos meses</h2></div>
+  <a class="b" id="rem" href="#p1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg><span id="remTxt">Escolha o dia no passo 1</span></a>
+  <ul class="how" id="remHow"><li id="how1">A agenda do celular abre com o lembrete pronto.</li><li id="how2">Toque em <b>Salvar</b>.</li></ul>
+  <p class="alt" id="alt"></p>
+  <details id="ios" hidden><summary>Não abriu? Faça à mão no Calendário</summary>
+   <ol class="steps">
+    <li>Abra o app <b>Calendário</b> e toque em <b>+</b>.</li>
+    <li>Escreva <b>Oferta mensal · Causa da Bíblia</b>.</li>
+    <li>Escolha o dia <b id="iosDay">20</b> deste mês ou do próximo.</li>
+    <li>Em <b>Repetir</b>, escolha <b>Todo Mês</b>. Em <b>Alerta</b>, escolha <b>1 dia antes</b>.</li>
+    <li>Toque em <b>Adicionar</b>.</li>
+   </ol>
+  </details>
+ </section>
+</main>
+
+<footer class="wrap">
+ <q>Deus ama quem dá com alegria.</q>
+ <p>2 Coríntios 9.7</p>
+ <p style="margin-top:14px"><b>Sociedade Bíblica do Brasil</b> · CNPJ 33.579.376/0001-51</p>
+ <p>Obrigado por levar a Palavra de Deus a mais pessoas.</p>
+</footer>
+
+<script>
+{
+const KEY="doesbb@sbb.org.br",CODE="00020126390014br.gov.bcb.pix0117doesbb@sbb.org.br5204000053039865802BR5921SOC BIBLICA DO BRASIL6007BARUERI62070503***6304E72B",SK="oferta-mensal-sbb",QUICK=[5,10,15,20,25];
+const $=i=>document.getElementById(i),pad=n=>String(n).padStart(2,"0");
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+let dia=0;
+function hashDia(){const m=/^#dia-(\d{1,2})$/.exec(location.hash);const n=m?+m[1]:0;return n>=1&&n<=28?n:0}
+function stored(){try{const n=+localStorage.getItem(SK+"-dia");return n>=1&&n<=28?n:0}catch(e){return 0}}
+function keep(){try{localStorage.setItem(SK+"-dia",dia)}catch(e){}window.claude?.hot?.snapshot?.(()=>({dia}))}
+function next(){const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());let d=new Date(t.getFullYear(),t.getMonth(),dia);if(d<t)d=new Date(t.getFullYear(),t.getMonth()+1,dia);return{d,days:Math.round((d-t)/864e5)}}
+function gcal(d){
+ const ds=d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
+ const det="Hoje é o dia da sua oferta mensal pela Causa da Bíblia. Obrigado por ajudar a levar a Palavra de Deus a mais pessoas.\n\nChave Pix: "+KEY+"\nAntes de confirmar, veja se aparece o nome Sociedade Bíblica do Brasil.";
+ return "https://calendar.google.com/calendar/render?"+new URLSearchParams({action:"TEMPLATE",text:"Oferta mensal · Causa da Bíblia",details:det,dates:ds+"T090000/"+ds+"T091500",ctz:"America/Sao_Paulo",recur:"RRULE:FREQ=MONTHLY;BYMONTHDAY="+dia}).toString();
+}
+function render(){
+ document.querySelectorAll("#quick button[data-d],#days button").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.d===dia)));
+ const o=$("other");if(o){const custom=dia>0&&!QUICK.includes(dia);o.setAttribute("aria-pressed",String(custom));o.textContent=custom?"Dia "+dia:"Outro dia"}
+ const has=dia>0,rem=$("rem"),alt=$("alt");
+ $("chosen").hidden=!has;$("st1").classList.toggle("done",has);
+ $("q1").textContent=has?"Seu dia de oferta":"Qual dia do mês fica melhor?";
+ alt.textContent="";
+ if(!has){rem.href="#p1";rem.classList.add("off");$("remTxt").textContent="Escolha o dia no passo 1";$("remHow").hidden=true;return}
+ const {d,days}=next();
+ $("dayTxt").textContent="Todo dia "+dia;
+ const L=$("left");L.textContent=days===0?"É hoje":days===1?"É amanhã":"Faltam "+days+" dias";L.classList.toggle("near",days<=3);
+ $("h1").textContent=days===0?"Hoje é o dia da sua oferta":"Sua oferta mensal";
+ const ics="oferta-dia-"+pad(dia)+".ics",g=gcal(d);
+ rem.classList.remove("off");$("remTxt").textContent="Colocar lembrete na agenda";$("remHow").hidden=false;
+ rem.href=IOS?ics:g;
+ $("how1").innerHTML=IOS?"A agenda do iPhone abre com o lembrete pronto.":"A Agenda do Google abre já preenchida.";
+ $("how2").innerHTML=IOS?"Toque em <b>Adicionar à agenda</b>. Pronto: todo mês o celular avisa você um dia antes e no dia, às 9h.":"Toque em <b>Salvar</b>. Pronto: todo mês o celular avisa você.";
+ const a=document.createElement("a");a.href=IOS?g:ics;a.textContent=IOS?"Prefere a Agenda do Google? Toque aqui":"Usa a agenda Samsung ou outra? Toque aqui";alt.append(a);
+ $("ios").hidden=!IOS;$("iosDay").textContent=dia;
+}
+function choose(n){dia=n;keep();try{history.replaceState(null,"","#dia-"+n)}catch(e){}$("days").hidden=true;render()}
+function start(data){
+ dia=hashDia()||(+data?.dia>=1&&+data.dia<=28?+data.dia:0)||stored();
+ $("quick").innerHTML=QUICK.map(n=>`<button type="button" data-d="${n}" aria-pressed="false">${n}</button>`).join("")+`<button type="button" class="other" id="other" aria-pressed="false" aria-expanded="false">Outro dia</button>`;
+ $("days").innerHTML=Array.from({length:28},(_,i)=>`<button type="button" data-d="${i+1}" aria-pressed="false">${i+1}</button>`).join("");
+ const onPick=e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.id==="other"){const h=!$("days").hidden;$("days").hidden=h;b.setAttribute("aria-expanded",String(!h));return}
+  choose(+b.dataset.d)};
+ $("quick").addEventListener("click",onPick);$("days").addEventListener("click",onPick);
+ let tm;
+ $("copy").addEventListener("click",async()=>{
+  const btn=$("copy");
+  try{await navigator.clipboard.writeText(KEY);btn.classList.add("copied");$("copyTxt").textContent="Chave copiada";$("ok").textContent="Pronto! Agora abra o app do seu banco e cole a chave no Pix.";
+   clearTimeout(tm);tm=setTimeout(()=>{btn.classList.remove("copied");$("copyTxt").textContent="Copiar a chave Pix"},6000)}
+  catch(e){$("ok").textContent="Não deu para copiar sozinho. Digite no app do banco: "+KEY}
+ });
+ $("copyCode").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(CODE);$("ok2").textContent="Código copiado! No app do banco, escolha Pix copia e cola e cole."}
+  catch(e){$("ok2").textContent="Não deu para copiar sozinho. Use o QR code acima ou a chave Pix."}
+ });
+ addEventListener("hashchange",()=>{const n=hashDia();if(n&&n!==dia){dia=n;keep();render()}});
+ if(dia)keep();
+ render();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
