@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Causa da Biblia//Oferta mensal//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oferta-mensal-dia-11@causa-da-biblia
+DTSTAMP:20261218T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270111T090000
+DTEND;TZID=America/Sao_Paulo:20270111T091500
+RRULE:FREQ=MONTHLY;BYMONTHDAY=11
+SUMMARY:Oferta mensal · Causa da Bíblia
+DESCRIPTION:Hoje é o dia da sua oferta mensal pela Causa da Bíblia. Obrig
+ ado por ajudar a levar a Palavra de Deus a mais pessoas.\n\nChave Pix: doe
+ sbb@sbb.org.br\nAntes de confirmar\, veja se aparece o nome Sociedade Bíb
+ lica do Brasil.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã é o dia da sua oferta mensal pela Causa da Bíblia
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é o dia da sua oferta mensal pela Causa da Bíblia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
